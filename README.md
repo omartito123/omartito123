@@ -1,5 +1,6 @@
-<h1 align="center">Hi, I'm Omar Muslim 👋</h1>
-<h3 align="center">Full-Stack Developer · Building real-time & AI-powered products</h3>
+<p align="center">
+  <img src="./banner.svg" width="100%" alt="Omar Muslim - Full-Stack Developer" />
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/omar-muslim-97a078246/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
