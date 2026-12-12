@@ -65,13 +65,5 @@ Building secure-by-design systems — authentication & authorization, API securi
 
 ---
 
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=omartito123&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omartito123&layout=compact&theme=github_dark&hide_border=true" />
-</p>
-
----
 
 <p align="center"><i>💬 Ask me about backend architecture, microservices, security, or automating business workflows.</i></p>
