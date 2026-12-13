@@ -10,34 +10,34 @@
 
 ---
 
-### 🧑‍💻 About me
+###  About me
 
-- 🚀 **7 years** building production web & mobile systems end to end — backend, apps, dashboards, deployment
-- 🏢 Building software at **[Acwad Technology](https://acwad-technology.com)** for clients in Egypt 🇪🇬 and Saudi Arabia 🇸🇦
-- ⚡ Focus: scalable Node.js/TypeScript backends, real-time systems, and AI agents on top of business data
-- 📍 Alexandria, Egypt · Open to **remote roles & freelance projects**
+-  **7 years** building production web & mobile systems end to end — backend, apps, dashboards, deployment
+-  Building software at **[Acwad Technology](https://acwad-technology.com)** for clients in Egypt 🇪🇬 and Saudi Arabia 🇸🇦
+-  Focus: scalable Node.js/TypeScript backends, real-time systems, and AI agents on top of business data
+-  Alexandria, Egypt · Open to **remote roles & freelance projects**
 
 ---
 
-### 🎯 What I do
+###  What I do
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-#### 🧩 Software Engineering
+####  Software Engineering
 Designing and shipping complete products — clean architecture, APIs, databases, mobile & web apps, CI/CD and deployment.
 
 </td>
 <td width="33%" valign="top">
 
-#### 🔗 Microservices
+####  Microservices
 Splitting systems into independent, scalable services — service communication, message queues (Redis/BullMQ), real-time events, containerized deployment.
 
 </td>
 <td width="33%" valign="top">
 
-#### 🛡️ Cybersecurity
+####  Cybersecurity
 Building secure-by-design systems — authentication & authorization, API security, data protection, and hardening backends against common attacks (OWASP Top 10).
 
 </td>
@@ -46,7 +46,7 @@ Building secure-by-design systems — authentication & authorization, API securi
 
 ---
 
-### 🛠️ Tech stack
+###  Tech stack
 
 <p>
   <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,react,postgres,supabase,redis,docker,linux,git,github&perline=12" />
@@ -56,15 +56,15 @@ Building secure-by-design systems — authentication & authorization, API securi
 
 ---
 
-### 🌟 Featured work
+###  Featured work
 
 | Project | What it is | Stack |
 |---|---|---|
-| 🚗 **Smart Line** | Ride-hailing platform — customer app, captain app, admin dashboard & real-time backend. Live on Google Play & App Store | TypeScript, Node.js/Express, Socket.IO, Redis, BullMQ, PostgreSQL/PostGIS, React Native |
-| 🤖 **[Optrem](https://optrem.com)** | AI-agent chat on top of an ERP — POS integration, automation, Telegram bot & Meta (Facebook/Instagram) integration | Node.js, TypeScript, n8n, AI agents |
-| 🏙️ **[AoneAll](https://github.com/omartito123/AoneAll_1)** | One City. One App. One Intelligent Experience. | TypeScript |
+|  **Smart Line** | Ride-hailing platform — customer app, captain app, admin dashboard & real-time backend. Live on Google Play & App Store | TypeScript, Node.js/Express, Socket.IO, Redis, BullMQ, PostgreSQL/PostGIS, React Native |
+|  **[Optrem](https://optrem.com)** | AI-agent chat on top of an ERP — POS integration, automation, Telegram bot & Meta (Facebook/Instagram) integration | Node.js, TypeScript, n8n, AI agents |
+|  **[AoneAll](https://github.com/omartito123/AoneAll_1)** | One City. One App. One Intelligent Experience. | TypeScript |
 
 ---
 
 
-<p align="center"><i>💬 Ask me about backend architecture, microservices, security, or automating business workflows.</i></p>
+<p align="center"><i> Ask me about backend architecture, microservices, security, or automating business workflows.</i></p>
